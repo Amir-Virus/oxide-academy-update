@@ -1,0 +1,15 @@
+
+{
+  "latest_version_code": 1,
+  "latest_version_name": "1.0",
+  "minimum_supported_version_code": 1,
+  "force_update": true,
+  "update_message": "نسخه جدید Oxide Academy منتشر شده است.",
+  "download_sources": {
+    "myket": "",
+    "cafebazaar": "",
+    "google_play": "",
+    "direct": ""
+  },
+  "preferred_source": "myket"
+}
