@@ -2,7 +2,7 @@
 {
   "latest_version_code": 2,
   "latest_version_name": "1.1",
-  "minimum_supported_version_code": 4,
+  "minimum_supported_version_code": 2,
   "force_update": true,
   "update_message": "نسخه جدید آکادمی اکسید | Oxide Academy منتشر شده است.",
   "download_sources": {
