@@ -1,11 +1,11 @@
 {
   "enabled": true,
-  "notification_id": 74,
+  "notification_id": 75,
   "title": "📢 آکادمی اکسید | Oxide Academy 📢",
   "message": "وارد کانالمون بشید 😁♥️",
   "type": "info",
   "show_popup": true,
   "show_notification": true,
-  "button_text": "متوجه شدم",
+  "button_text": "عضویت",
   "button_url": "rubika.ir/OXIDE_ACADEMY"
 }
