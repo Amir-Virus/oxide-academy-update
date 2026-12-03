@@ -1,11 +1,11 @@
 {
   "enabled": true,
-  "notification_id": 73,
-  "title": "بروزرسانی جدید !",
-  "message": "نسخه جدید بزودی توی مایکت قرار میگیره فقط زمان میخایم تا برنامه رو تکمیل کنیم",
+  "notification_id": 74,
+  "title": "📢 آکادمی اکسید | Oxide Academy 📢",
+  "message": "وارد کانالمون بشید 😁♥️",
   "type": "info",
   "show_popup": true,
   "show_notification": true,
-  "button_text": "حله",
-  "button_url": "تست"
+  "button_text": "متوجه شدم",
+  "button_url": ""
 }
