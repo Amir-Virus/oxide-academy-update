@@ -1,10 +1,10 @@
 {
   "enabled": true,
-  "notification_id": 68,
+  "notification_id": 70,
   "title": "📢 تست اعلان Oxide Academy",
-  "message": "اگر این پیام را در نوار اعلان گوشی می‌بینی، سیستم اعلان پس‌زمینه کار می‌کند.",
+  "message": "این اعلان باید در هر دو بخش نمایش داده شود.",
   "type": "info",
-  "show_popup": false,
+  "show_popup": true,
   "show_notification": true,
   "button_text": "متوجه شدم",
   "button_url": ""
