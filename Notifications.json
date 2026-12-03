@@ -1,11 +1,11 @@
 {
   "enabled": true,
-  "notification_id": 70,
-  "title": "📢 تست اعلان Oxide Academy",
-  "message": "این اعلان باید در هر دو بخش نمایش داده شود.",
+  "notification_id": 71,
+  "title": "بروزرسانی جدید !",
+  "message": "نسخه جدید بزودی توی مایمت قرار میگیره فقط زمان میخایم تا برنامه رو تکمیل کنیم",
   "type": "info",
   "show_popup": true,
   "show_notification": true,
-  "button_text": "متوجه شدم",
+  "button_text": "حله",
   "button_url": ""
 }
