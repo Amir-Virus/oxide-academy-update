@@ -1,9 +1,9 @@
 {
   "enabled": true,
-  "notification_id": 1,
-  "title": "به Oxide Academy خوش آمدید",
-  "message": "برای اطلاع از آخرین آموزش‌ها و تغییرات برنامه همراه ما باشید.",
-  "type": "info",
+  "notification_id": 2,
+  "title": "📢 اطلاعیه جدید",
+  "message": "نسخه جدید Oxide Academy منتشر شد!",
+  "type": "update",
   "date": "2026-12-03",
   "button_text": "متوجه شدم",
   "button_url": "",
