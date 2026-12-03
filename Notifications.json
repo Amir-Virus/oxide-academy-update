@@ -1,11 +1,11 @@
 {
   "enabled": true,
-  "notification_id": 2,
-  "title": "📢 اطلاعیه جدید",
-  "message": "نسخه جدید Oxide Academy منتشر شد!",
-  "type": "update",
-  "date": "2026-12-03",
+  "notification_id": 68,
+  "title": "📢 تست اعلان Oxide Academy",
+  "message": "اگر این پیام را در نوار اعلان گوشی می‌بینی، سیستم اعلان پس‌زمینه کار می‌کند.",
+  "type": "info",
+  "show_popup": false,
+  "show_notification": true,
   "button_text": "متوجه شدم",
-  "button_url": "",
-  "show_popup": true
+  "button_url": ""
 }
